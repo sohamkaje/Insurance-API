@@ -173,37 +173,6 @@ curl -X PATCH http://localhost:8080/api/policies/1/cancel
 curl -X DELETE http://localhost:8080/api/policies/1
 ```
 
-## 🏗️ Project Structure
-
-```
-insurance-api/
-├── src/
-│   ├── main/
-│   │   ├── java/com/insurance/
-│   │   │   ├── InsuranceApiApplication.java      # Main application class
-│   │   │   ├── config/
-│   │   │   │   └── DataInitializer.java          # Sample data loader
-│   │   │   ├── controller/
-│   │   │   │   └── PolicyController.java         # REST endpoints
-│   │   │   ├── model/
-│   │   │   │   ├── Policy.java                   # Entity class
-│   │   │   │   ├── PolicyType.java               # Enum
-│   │   │   │   └── PolicyStatus.java             # Enum
-│   │   │   ├── repository/
-│   │   │   │   └── PolicyRepository.java         # JPA repository
-│   │   │   ├── service/
-│   │   │   │   └── PolicyService.java            # Business logic
-│   │   │   └── exception/
-│   │   │       ├── GlobalExceptionHandler.java   # Exception handling
-│   │   │       ├── PolicyNotFoundException.java
-│   │   │       ├── DuplicatePolicyException.java
-│   │   │       └── ErrorResponse.java
-│   │   └── resources/
-│   │       └── application.properties             # Configuration
-│   └── test/
-└── pom.xml                                         # Maven configuration
-```
-
 ## 🎯 Key Spring Boot Concepts Demonstrated
 
 1. **Dependency Injection** - Constructor-based injection in controllers and services
@@ -235,7 +204,3 @@ The application comes pre-loaded with 5 sample policies:
 3. Health Insurance - John Smith
 4. Life Insurance - Robert Johnson
 5. Business Insurance - Tech Solutions Inc
-
-## 📝 License
-
-This project is created for educational and portfolio purposes.
